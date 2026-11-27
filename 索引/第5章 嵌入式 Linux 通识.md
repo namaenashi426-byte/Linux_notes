@@ -1,4 +1,4 @@
-# 第5章 嵌入式Linux C-C++通识和各种库函数
+# 第5章 嵌入式 Linux 通识
 
 9 篇主题笔记。
 
@@ -14,30 +14,32 @@
 	- write：来自`<unistd.h>`，从buf写入n_bytes个字节到fd，返回实际写入的字节数。
 	- close：来自`<unistd.h>`，释放fd。
 	- lseek：来自`<unistd.h>`，设置已打开文件的读写偏移量（file offset）。
-- [[03 终端编程]]
+- [[03 sysfs 文件系统]]
+	- sysfs 文件系统。
+	- 通过 sysfs 操作 GPIO。
+- [[04 终端编程]]
 	- 库文件（termios.h）：`<termios.h>`。
-	- tty设备：泛指计算机“终端设备”，有
+	- tty设备节点及类型
+	- 已注册终端
 	- termios结构体：来自`<termios.h>`，“终端属性结构体”，内含输入/输出波特率、控制标志（输入、输…
 	- tcgetattr：读取 `fd` 终端当前的属性，写进 `termios_p` 指向的结构体 —— 相当于给 …
 	- cfmakeraw：把 `termios_p` 配置成“原始模式”：关闭行缓冲/规范模式、关闭回显、关闭特殊字符…
 	- 控制字符标志位（c_cflag）配置：`termios` 的 `c_cflag` 字段负责“数据位 / 校验位 / 停止位 / 硬…
 	- cfsetspeed：同时设置输入、输出波特率。
 	- tcsetattr：把 `termios_p` 里配置好的属性应用到 `fd` 终端 —— 相当于“配置落盘”，…
-- [[04 Input 子系统]]
+- [[05 Input 子系统]]
 	- 库文件（linux-input.h）：`<linux/input.h>`。
 	- input设备节点：/dev/input/。
 	- 已注册输入设备：/proc/bus/input/devices。
 	- input_event结构体：来自`<linux/input.h>`，input子系统转换而来的对应的“输入事件结构体”。
-- [[05 音频：设备与库]]
+- [[06 音频编程]]
 	- 库文件（alsa-asoundlib.h）：`<alsa/asoundlib.h>`
 	- sound设备节点：/dev/snd/。
 	- 已注册声卡：/proc/asound/。
-- [[06 音频：混音器初始化]]
 	- snd_mixer_open：混音器初始化第 1 步：创建混音器句柄。
 	- snd_mixer_attach：初始化第 2 步：把混音器绑定到具体声卡。
 	- snd_mixer_selem_register：初始化第 3 步：注册混音器元素（selem）。
 	- snd_mixer_load：初始化第 4 步：加载该声卡的混音器配置，加载完成后才有元素可遍历。
-- [[07 音频：元素遍历与属性判断]]
 	- snd_mixer_first_elem：取第一个元素，常作为遍历起点。
 	- snd_mixer_last_elem：取最后一个元素。
 	- snd_mixer_elem_next：取下一个元素，配合 `first_elem` 做遍历。
@@ -51,7 +53,6 @@
 	- snd_mixer_selem_has_capture_channel：判断元素在**录音**方向是否包含指定通道。
 	- snd_mixer_selem_is_playback_mono：判断元素在**播放**方向是否为单声道。
 	- snd_mixer_selem_is_capture_mono：判断元素在**录音**方向是否为单声道。
-- [[08 音频：音量读写]]
 	- snd_mixer_selem_get_playback_volume：读取**播放**方向指定声道的音量。
 	- snd_mixer_selem_get_capture_volume：读取**录音**方向指定声道的音量。
 	- snd_mixer_selem_set_playback_volume：设置**播放**方向指定声道的音量。
@@ -60,4 +61,4 @@
 	- snd_mixer_selem_set_capture_volume_all：一次性设置**录音**方向所有声道的音量。
 	- snd_mixer_selem_get_playback_volume_range：取元素在**播放**方向的音量范围，用于把界面的 0~100 百分比映射到硬件区间。
 	- snd_mixer_selem_get_capture_volume_range：取元素在**录音**方向的音量范围。
-- [[09 音频：关闭混音器]]
+	- snd_mixer_close：释放混音器句柄。

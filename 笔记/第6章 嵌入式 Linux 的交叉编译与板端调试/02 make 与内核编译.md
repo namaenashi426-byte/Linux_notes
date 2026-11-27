@@ -14,7 +14,7 @@
 5. **编译镜像**
 	- `make zImage -j<n>`：内核镜像，产物在 `arch/arm/boot/zImage`
 	- `make dtbs -j<n>`：设备树二进制，产物在 `arch/arm/boot/dts/*.dtb`
-	- `make modules -j<n>`：驱动模块，在各驱动目录生成 `.ko`
+	- `make modules -j<n>`：内核模块，在各驱动目录生成 `.ko`
 	- `-j<n>`：并行任务数，一般取 CPU 核心数
 6. **收拢产物**
 	- `make modules_install INSTALL_MOD_PATH=~/tmp_dir`：把模块安装到临时目录，便于传输

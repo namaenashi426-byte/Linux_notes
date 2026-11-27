@@ -1,6 +1,6 @@
 # 第8章 Qt程序设计
 
-6 篇主题笔记。
+8 篇主题笔记。
 
 - [[01 环境与构建]]
 	- 库文件（QWidgets）：`<QWidgets>`
@@ -27,3 +27,23 @@
 - [[06 定时器与外部程序]]
 	- QTimer类：来自\<QTimer\>，相当于Qt定时器（对象可作为超时信号的发送者），定时将在 Qt 事…
 	- QProcess：：startDetached
+- [[07 QProcess 与进程生命周期]]
+	- QProcess类：Qt 子进程管理对象。
+	- start函数：异步启动外部程序。
+	- state函数：查询 NotRunning / Starting / Running。
+	- started信号：exec 成功，不代表业务成功。
+	- finished信号：进程结束，检查退出码和 ExitStatus。
+	- ExitStatus枚举：NormalExit / CrashExit。
+	- exitCode：进程退出码；非零表示失败，但 CrashExit 时不能当业务码。
+	- errorOccurred信号：FailedToStart / Crashed / Timedout 等。
+	- terminate函数：请求退出，Unix 下发 SIGTERM。
+	- kill函数：强制终止，Unix 下发 SIGKILL。
+	- waitForFinished函数：阻塞等待进程结束。
+	- aboutToQuit信号：应用事件循环退出前的清理。
+	- setupChildProcess函数：子进程 fork 后、exec 前的钩子；父死信号可在此调用 prctl。
+- [[08 QLockFile 与单实例锁]]
+	- QLockFile类：用锁文件限制同一路径上的重复启动。
+	- tryLock函数：尝试获取锁；判断并清理陈旧锁，再重试创建。
+	- error函数：LockFailedError / PermissionError / UnknownError。
+	- QLockFile底层机制：O_EXCL 原子创建、flock、PID/进程名/机器 ID、启动 ID。
+	- 单实例示例与使用边界。

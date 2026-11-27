@@ -24,53 +24,21 @@
             }
           },
           {
-            "id": "7b8561484e346aea",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "索引/第1章 基础命令.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "第1章 基础命令"
-            }
-          },
-          {
-            "id": "de4041be69f3bd66",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "索引/第5章 嵌入式Linux C-C++通识和各种库函数.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "第5章 嵌入式Linux C-C++通识和各种库函数"
-            }
-          },
-          {
-            "id": "bdb8141c3a4f9177",
+            "id": "13a84c0959db33ff",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "笔记/第1章 基础命令/10 音视频处理.md",
+                "file": "笔记/第5章 嵌入式 Linux 通识/03 sysfs 文件系统.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10 音视频处理"
+              "title": "03 sysfs 文件系统"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -142,7 +110,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 362.5
+    "width": 354.5
   },
   "right": {
     "id": "9b21cd7d1fb33cda",
@@ -158,7 +126,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "索引/第5章 嵌入式Linux C-C++通识和各种库函数.md",
+                "file": "笔记/第5章 嵌入式 Linux 通识/03 sysfs 文件系统.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -168,7 +136,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "第5章 嵌入式Linux C-C++通识和各种库函数 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
@@ -177,7 +145,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "笔记/第1章 基础命令/10 音视频处理.md",
+                "file": "笔记/第5章 嵌入式 Linux 通识/03 sysfs 文件系统.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -248,53 +216,53 @@
       "word-search:增强搜索": false
     }
   },
-  "active": "bdb8141c3a4f9177",
+  "active": "13a84c0959db33ff",
   "lastOpenFiles": [
-    "笔记撰写经验.md",
-    "图片/第1章 基础命令/反引号（）.png",
+    "索引/Linux学习笔记.md",
+    "笔记/第5章 嵌入式 Linux 通识/03 sysfs 文件系统.md",
     "笔记/第1章 基础命令/10 音视频处理.md",
+    "索引/第5章 嵌入式 Linux 通识.md",
+    "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/02 make 与内核编译.md",
+    "笔记/第5章 嵌入式 Linux 通识/04 终端编程.md",
+    "索引/第6章 嵌入式 Linux 的交叉编译与板端调试.md",
+    "笔记/第5章 嵌入式 Linux 通识/06 音频编程.md",
+    "笔记/第5章 嵌入式 Linux 通识/05 Input 子系统.md",
+    "笔记/第5章 嵌入式 Linux 通识/02 文件 IO.md",
+    "笔记/第5章 嵌入式 Linux 通识/01 前置知识.md",
+    "笔记/第1章 基础命令/08 网络与传输.md",
+    "笔记/第7章 线程与进程/04 进程基础.md",
+    "笔记/第7章 线程与进程/06 进程组与会话.md",
+    "笔记/第8章 Qt程序设计/02 调试输出与信号槽.md",
+    "笔记/第8章 Qt程序设计/06 定时器与外部程序.md",
+    "笔记/第8章 Qt程序设计/07 QProcess 与进程生命周期.md",
+    "笔记/第1章 基础命令/02 目录操作.md",
+    "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/99 调试问题记录-板端中文显示异常.md",
+    "笔记/第1章 基础命令/03 文件操作.md",
+    "笔记/第9章 Shell 编程/01 Shell 基础语法.md",
+    "索引/第9章 Shell 编程.md",
+    "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/Pasted image 20261127182110.png",
+    "笔记/第1章 基础命令/01 命令基础.md",
+    "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/04 NFS 网络调试.md",
+    "笔记/第1章 基础命令/06 输出与重定向.md",
+    "索引/第1章 基础命令.md",
+    "图片/第1章 基础命令/ls命令(list files).png",
+    "图片/第1章 基础命令/ls命令(list files).png",
+    "图片/第1章 基础命令/which命令.png",
+    "图片/第1章 基础命令/中央裁剪示意图.png",
+    "索引/第9章 Shell 编程.md~RF9621a7a.TMP",
+    "笔记/第9章 Shell 编程",
+    "图片/第1章 基础命令/反引号（）.png",
     "图片/第1章 基础命令/echo命令.png",
     "图片/第1章 基础命令/特殊路径符.png",
-    "图片/第1章 基础命令/中央裁剪示意图.png",
-    "图片/第1章 基础命令/示意图.md",
     "图片/第1章 基础命令/重定向符（›和››）.png",
-    "笔记/第3章 权限控制/02 用户与用户组管理.md",
-    "索引/第3章 权限控制.md",
-    "索引/Linux学习笔记.md",
-    "索引/第1章 基础命令.md",
-    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/01 前置知识.md",
-    "索引/第5章 嵌入式Linux C-C++通识和各种库函数.md",
-    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/02 文件 IO.md",
-    "笔记/第1章 基础命令/01 命令基础.md",
-    "笔记/第1章 基础命令/09 音频控制.md",
-    "笔记/第1章 基础命令/10 ffmpeg.md",
-    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/05 音频：设备与库.md",
-    "笔记/第1章 基础命令/05 查找与筛选.md",
-    "笔记/第4章 C-C++通识和各种库函数/09 C++ 特性.md",
-    "笔记/第1章 基础命令/02 目录操作.md",
-    "笔记/第3章 权限控制/03 权限位解析.md",
-    "索引/第8章 Qt程序设计.md",
-    "笔记/第8章 Qt程序设计/01 环境与构建.md",
-    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/06 音频：混音器初始化.md",
-    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/07 音频：元素遍历与属性判断.md",
-    "图片/第1章 基础命令/which命令.png",
     "图片/第2章 Vi-Vim编辑器/简介.png",
-    "图片/第2章 Vi-Vim编辑器/工作模式.png",
-    "图片/第3章 权限控制/用户与用户组.png",
-    "图片/第3章 权限控制/权限信息解析-2.png",
-    "索引/插件维护.md",
     "未命名.base",
-    "索引/搜索指南.md",
     "索引/整词搜索.html",
     "索引/_search_data.json",
     "__t.txt",
-    "索引/命令与函数总表.md",
     "未命名 1.base",
-    "索引/第6章 嵌入式Linux的C编译与调试.md",
     "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/音频编程/混音器（mixer）",
     "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/音频编程/基础",
-    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/音频编程",
-    "笔记/第4章 C-C++通识和各种库函数",
-    "笔记/第6章 嵌入式Linux的C编译与调试"
+    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/音频编程"
   ]
 }
