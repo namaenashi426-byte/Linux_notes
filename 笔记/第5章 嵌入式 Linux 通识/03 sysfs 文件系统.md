@@ -23,12 +23,17 @@
 			- 例如 GPIO5_3，若 N=32，则计算结果即为 131。
 	- **unexport**：删除导出的 GPIO 引脚。
 	- gpiochip\*：GPIO 组控制器目录。
-		- base：该组控制器中最小的 GPIO 引脚编号，等于 `(组号 - 1) * N`。
-		- label：该组控制器标签。
-		- ngpio：该组控制器的 GPIO 总引脚数量（N）。
+		- base：
+			- 该组控制器中最小的 GPIO 引脚编号，等于 `(组号 - 1) * N`。
+		- label：
+			- 该组控制器标签。
+		- ngpio：
+			- 该组控制器的 GPIO 总引脚数量（N）。
 	- gpio\*：已导出的可控制的 GPIO 目录。
-		- direction：配置 GPIO 输入输出模式（方向），`out` 或 `in`。
-		- active_low：配置 GPIO 引脚极性，`0` 不反相、`1` 反相。
+		- direction：
+			- 配置 GPIO 输入输出模式（方向），`out` 或 `in`。
+		- active_low：
+			- 配置 GPIO 引脚极性，`0` 不反相、`1` 反相。
 		- value：
 			- 配置 GPIO 引脚电平，`0` 低电平，`1` 高电平；
 			- 方向为 `out` 时可读可写，方向为 `in` 时只读（写会报 `Operation not permitted`）。
