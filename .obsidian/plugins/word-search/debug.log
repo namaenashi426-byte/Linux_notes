@@ -18624,3 +18624,125 @@
   02 make 与内核编译 › 两个例子 第45行 匹配=[内核模块]
   03 sysfs 文件系统 › sysfs 文件系统 第11行 匹配=[内核模块]
   03 sysfs 文件系统 › sysfs 文件系统 第12行 匹配=[内核模块]
+10:43:17 搜索 "aplay" | mode=word | cs=false | 命中=5
+  06 定时器与外部程序 › QProcess：：startDetached 第11行 匹配=[aplay]
+  09 音频控制 › aplay：播放音频 第1行 匹配=[aplay]
+  09 音频控制 › aplay：播放音频 第4行 匹配=[aplay]
+  11 进程与信号 › pgrep命令 第93行 匹配=[aplay]
+  11 进程与信号 › pidof命令 第113行 匹配=[aplay]
+10:43:17 打开 09 音频控制 | detectMode=editor | hasEditor=true | getMode=source
+10:45:50 搜索 "aplay" | mode=word | cs=false | 命中=5
+  06 定时器与外部程序 › QProcess：：startDetached 第11行 匹配=[aplay]
+  09 音频控制 › aplay：播放音频 第1行 匹配=[aplay]
+  09 音频控制 › aplay：播放音频 第4行 匹配=[aplay]
+  11 进程与信号 › pgrep命令 第93行 匹配=[aplay]
+  11 进程与信号 › pidof命令 第113行 匹配=[aplay]
+10:45:55 搜索 "aplay" | mode=word | cs=false | 命中=5
+  06 定时器与外部程序 › QProcess：：startDetached 第11行 匹配=[aplay]
+  09 音频控制 › aplay：播放音频 第1行 匹配=[aplay]
+  09 音频控制 › aplay：播放音频 第4行 匹配=[aplay]
+  11 进程与信号 › pgrep命令 第93行 匹配=[aplay]
+  11 进程与信号 › pidof命令 第113行 匹配=[aplay]
+10:46:02 搜索 "aplay" | mode=word | cs=false | 命中=5
+  06 定时器与外部程序 › QProcess：：startDetached 第11行 匹配=[aplay]
+  09 音频控制 › aplay：播放音频 第1行 匹配=[aplay]
+  09 音频控制 › aplay：播放音频 第4行 匹配=[aplay]
+  11 进程与信号 › pgrep命令 第93行 匹配=[aplay]
+  11 进程与信号 › pidof命令 第113行 匹配=[aplay]
+10:46:06 搜索 "aplay" | mode=word | cs=false | 命中=5
+  06 定时器与外部程序 › QProcess：：startDetached 第11行 匹配=[aplay]
+  09 音频控制 › aplay：播放音频 第1行 匹配=[aplay]
+  09 音频控制 › aplay：播放音频 第4行 匹配=[aplay]
+  11 进程与信号 › pgrep命令 第93行 匹配=[aplay]
+  11 进程与信号 › pidof命令 第113行 匹配=[aplay]
+11:34:27 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  03 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第33行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第34行 匹配=[grep]
+  11 GStreamer 音视频播放 › 快速手动测试顺序 第148行 匹配=[grep]
+  12 进程与信号 › ps命令 第61行 匹配=[grep]
+  12 进程与信号 › ps命令 第63行 匹配=[grep]
+11:34:28 打开 05 查找与筛选 | detectMode=editor | hasEditor=true | getMode=source
+11:35:13 打开 05 查找与筛选 | detectMode=editor | hasEditor=true | getMode=source
+11:35:21 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  03 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第33行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第34行 匹配=[grep]
+  11 GStreamer 音视频播放 › 快速手动测试顺序 第148行 匹配=[grep]
+  12 进程与信号 › ps命令 第61行 匹配=[grep]
+  12 进程与信号 › ps命令 第63行 匹配=[grep]
+11:35:26 搜索 "grep" | mode=word | cs=false | 命中=14
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  03 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第33行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第34行 匹配=[grep]
+  11 GStreamer 音视频播放 › 快速手动测试顺序 第148行 匹配=[grep]
+  12 进程与信号 › ps命令 第61行 匹配=[grep]
+  12 进程与信号 › ps命令 第63行 匹配=[grep]
+11:35:28 搜索 "grep" | mode=word | cs=false | 命中=14
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  03 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第33行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第34行 匹配=[grep]
+  11 GStreamer 音视频播放 › 快速手动测试顺序 第148行 匹配=[grep]
+  12 进程与信号 › ps命令 第61行 匹配=[grep]
+  12 进程与信号 › ps命令 第63行 匹配=[grep]
+11:35:33 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  03 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第33行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第34行 匹配=[grep]
+  11 GStreamer 音视频播放 › 快速手动测试顺序 第148行 匹配=[grep]
+  12 进程与信号 › ps命令 第61行 匹配=[grep]
+  12 进程与信号 › ps命令 第63行 匹配=[grep]
+11:35:36 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  03 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第33行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第34行 匹配=[grep]
+  11 GStreamer 音视频播放 › 快速手动测试顺序 第148行 匹配=[grep]
+  12 进程与信号 › ps命令 第61行 匹配=[grep]
+  12 进程与信号 › ps命令 第63行 匹配=[grep]
+11:35:41 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  03 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第33行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素 第34行 匹配=[grep]
+  11 GStreamer 音视频播放 › 快速手动测试顺序 第148行 匹配=[grep]
+  12 进程与信号 › ps命令 第61行 匹配=[grep]
+  12 进程与信号 › ps命令 第63行 匹配=[grep]
+15:15:09 搜索 "ps" | mode=word | cs=false | 命中=19
+  03 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[ps]
+  04 终端编程 › 控制字符标志位（c_cflag）配置 第80行 匹配=[PS]
+  07 时间与休眠 › clock_gettime 第37行 匹配=[PS]
+  03 字符串的表示 › 可变长字符串列表 第30行 匹配=[PS]
+  02 指针与数组 › - 第8行 匹配=[PS]
+  01 root 与 sudo › root用户 第7行 匹配=[PS]
+  11 GStreamer 音视频播放 › 快速手动测试顺序 第148行 匹配=[ps]
+  12 进程与信号 › ps命令 第47行 匹配=[ps]
+15:15:09 打开 02 目录操作 | detectMode=editor | hasEditor=true | getMode=source
+15:15:12 打开 03 文件操作 | detectMode=editor | hasEditor=true | getMode=source
+15:15:14 打开 11 GStreamer 音视频播放 | detectMode=editor | hasEditor=true | getMode=source
+15:15:20 打开 12 进程与信号 | detectMode=editor | hasEditor=true | getMode=source
+15:54:51 搜索 "more" | mode=word | cs=false | 命中=2
+  04 文本查看 › more命令 第8行 匹配=[more]
+  04 文本查看 › more命令 第11行 匹配=[more]
+15:54:51 打开 04 文本查看 | detectMode=editor | hasEditor=true | getMode=source
+10:48:45 搜索 "alsa" | mode=word | cs=false | 命中=7
+  01 前置知识与 CMake 构建 › CMake 第52行 匹配=[ALSA]
+  06 音频编程 › 库文件（alsa-asoundlib.h） 第4行 匹配=[ALSA]
+  11 GStreamer 音视频播放 › gst-launch-1.0：手动搭建并运行管线 第141行 匹配=[ALSA]
+  09 ALSA 音频控制 › - 第1行 匹配=[ALSA]
+  09 ALSA 音频控制 › aplay：播放音频 第3行 匹配=[ALSA]
+  09 ALSA 音频控制 › alsamixer：调节音量 第16行 匹配=[ALSA]
+  09 ALSA 音频控制 › alsactl：保存 / 恢复声卡状态 第35行 匹配=[ALSA]
+10:48:46 打开 09 ALSA 音频控制 | detectMode=editor | hasEditor=true | getMode=source

@@ -29,16 +29,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "笔记/第1章 基础命令/10 音视频处理.md",
+                "file": "笔记/第1章 基础命令/10 FFmpeg 音视频处理.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10 音视频处理"
+              "title": "10 FFmpeg 音视频处理"
+            }
+          },
+          {
+            "id": "739ecda527cdc0a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "笔记/第1章 基础命令/11 GStreamer 音视频播放.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "11 GStreamer 音视频播放"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -106,11 +120,12 @@
               "title": "搜索"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 354.5
+    "width": 342.5
   },
   "right": {
     "id": "9b21cd7d1fb33cda",
@@ -145,7 +160,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "笔记/第1章 基础命令/10 音视频处理.md",
+                "file": "笔记/第1章 基础命令/11 GStreamer 音视频播放.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -216,35 +231,37 @@
       "word-search:增强搜索": false
     }
   },
-  "active": "049a6b1d1fcbfea6",
+  "active": "739ecda527cdc0a8",
   "lastOpenFiles": [
+    "索引/第1章 基础命令.md",
+    "笔记/第1章 基础命令/11 GStreamer 音视频播放.md",
+    "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/99 调试-板端终端单行命令异常截断.md",
+    "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/99 调试-板端中文显示异常.md",
+    "图片/第6章 嵌入式 Linux 的交叉编译与板端调试/板端终端单行命令异常截断.png",
+    "图片/第6章 嵌入式 Linux 的交叉编译与板端调试",
+    "图片/第6章 嵌入式 Linux 的交叉编译与板端调试/板端中文显示异常.png",
     "索引/Linux学习笔记.md",
-    "笔记/第5章 嵌入式 Linux 通识/06 音频编程.md",
+    "笔记/第1章 基础命令/10 FFmpeg 音视频处理.md",
+    "笔记/第1章 基础命令/09 ALSA 音频控制.md",
+    "笔记/第1章 基础命令/04 文本查看.md",
+    "笔记/第1章 基础命令/02 目录操作.md",
+    "笔记/第1章 基础命令/03 文件操作.md",
+    "笔记/第1章 基础命令/12 进程与信号.md",
+    "笔记/第1章 基础命令/05 查找与筛选.md",
+    "索引/第1章 基础命令.md~RF4279e31.TMP",
+    "笔记/第5章 嵌入式 Linux 通识/00 初识 Linux 文件系统.md",
+    "笔记/第5章 嵌入式 Linux 通识/01 前置知识与 CMake 构建.md",
     "笔记/第5章 嵌入式 Linux 通识/03 sysfs 文件系统.md",
-    "笔记/第1章 基础命令/10 音视频处理.md",
     "索引/第5章 嵌入式 Linux 通识.md",
+    "笔记/第5章 嵌入式 Linux 通识/06 音频编程.md",
     "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/02 make 与内核编译.md",
     "笔记/第5章 嵌入式 Linux 通识/04 终端编程.md",
     "索引/第6章 嵌入式 Linux 的交叉编译与板端调试.md",
     "笔记/第5章 嵌入式 Linux 通识/05 Input 子系统.md",
     "笔记/第5章 嵌入式 Linux 通识/02 文件 IO.md",
-    "笔记/第5章 嵌入式 Linux 通识/01 前置知识.md",
     "笔记/第1章 基础命令/08 网络与传输.md",
     "笔记/第7章 线程与进程/04 进程基础.md",
     "笔记/第7章 线程与进程/06 进程组与会话.md",
-    "笔记/第8章 Qt程序设计/02 调试输出与信号槽.md",
-    "笔记/第8章 Qt程序设计/06 定时器与外部程序.md",
-    "笔记/第8章 Qt程序设计/07 QProcess 与进程生命周期.md",
-    "笔记/第1章 基础命令/02 目录操作.md",
-    "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/99 调试问题记录-板端中文显示异常.md",
-    "笔记/第1章 基础命令/03 文件操作.md",
-    "笔记/第9章 Shell 编程/01 Shell 基础语法.md",
-    "索引/第9章 Shell 编程.md",
-    "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/Pasted image 20261127182110.png",
-    "笔记/第1章 基础命令/01 命令基础.md",
-    "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/04 NFS 网络调试.md",
-    "笔记/第1章 基础命令/06 输出与重定向.md",
-    "索引/第1章 基础命令.md",
     "图片/第1章 基础命令/ls命令(list files).png",
     "图片/第1章 基础命令/ls命令(list files).png",
     "图片/第1章 基础命令/which命令.png",
@@ -255,14 +272,11 @@
     "图片/第1章 基础命令/echo命令.png",
     "图片/第1章 基础命令/特殊路径符.png",
     "图片/第1章 基础命令/重定向符（›和››）.png",
-    "图片/第2章 Vi-Vim编辑器/简介.png",
     "未命名.base",
     "索引/整词搜索.html",
     "索引/_search_data.json",
     "__t.txt",
     "未命名 1.base",
-    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/音频编程/混音器（mixer）",
-    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/音频编程/基础",
-    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/音频编程"
+    "笔记/第5章 嵌入式Linux C-C++通识和各种库函数/音频编程/混音器（mixer）"
   ]
 }
