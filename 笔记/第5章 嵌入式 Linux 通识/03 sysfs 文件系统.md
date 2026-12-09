@@ -52,3 +52,10 @@ echo 1   > /sys/class/gpio/gpio131/value      # 输出高电平
 cat        /sys/class/gpio/gpio131/value      # 读回当前电平
 echo 131 > /sys/class/gpio/unexport           # 用完释放
 ```
+
+## 通过 sysfs 操作 backlight（屏幕背光亮度）
+
+- **操作目录**：**/sys/class/backlight/backlight**。
+- **目录结构**：
+	- brightness：亮度。
+	- max_brightness：最大亮度等级。

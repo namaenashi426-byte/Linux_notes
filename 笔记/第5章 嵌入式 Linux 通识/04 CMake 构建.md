@@ -1,16 +1,3 @@
-## 驱动程序
-
-- **说明**：负责完成硬件初始化与配置，向上提供标准访问接口，并处理中断、DMA、并发、错误与电源管理等，保证字节流/事件能正确、安全地进出。
-
-## 应用程序
-
-- **说明**：负责整体业务逻辑，通过驱动提供的接口使用外设，不直接操作硬件。
-
-## 文件描述符（fd）
-
-- **说明**：Linux 系统中代表“打开的文件或 I/O 资源”的非负整数索引（int 型）。Linux “一切皆文件”，进程通过 fd 操作文件、管道、套接字、终端等资源。
-- **回收**：程序退出前、或创建 fd 的函数返回前，必须用 `close(fd)`（`<unistd.h>`）释放，除非该函数将 fd 传递给调用者，届时可交由调用者释放。
-
 ## CMake
 
 - **说明**：跨平台的构建系统生成器。只需写 `CMakeLists.txt` 描述项目，CMake 会自动生成 Makefile、Ninja、Visual Studio 等构建文件，再用 `cmake` 命令在构建目录里编译。
@@ -120,7 +107,7 @@ target_link_libraries(vehicle_ui PRIVATE
 )
 ```
 
-### 6. 交叉编译工具链文件
+### 6. 交叉编译工具链文件 .cmake
 
 - **用途**：一个目标板对应一个 `.cmake` 配置（如 `arm-linux-toolchain.cmake`），构建时用 `--toolchain` 指定。
 
@@ -145,7 +132,7 @@ set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)    # 库只在目标环境找
 set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)    # 头文件只在目标环境找
 ```
 
-### 7. 构建命令
+### 7. 构建与编译命令
 
 1. **生成构建文件**
    - `cmake -S <源码目录> -B <构建目录>`：`CMakeLists.txt` 必须放在源码目录

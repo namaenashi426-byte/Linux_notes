@@ -17,3 +17,11 @@
 	`chown [-R] 用户:用户组 文件or文件夹`
 - `-R` 选项：对文件夹内所有内容执行相同操作。
 - 用户和用户组使用“：”做分隔。
+
+## 用户赋予家权限示例
+
+```shell
+mkdir -p /home/username
+chown username:usergroup /home/username
+chmod 700 /home/username
+```

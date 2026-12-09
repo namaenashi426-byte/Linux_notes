@@ -18,7 +18,7 @@
 - **WSL 不会自动识别 USB**，需在 Windows 的 cmd 里用 `usbipd` 转接：
 	1. `usbipd list` 找到设备 id。
 	2. `usbipd bind -b <id>` 共享给 WSL（永久生效）。
-	3. `usbipd attach -b <id>` 添加给 WSL（**每次插拔、每次板子重启后都要重做**）。
+	3. `usbipd attach -w -b <id>` 添加给 WSL（**每次插拔、每次板子重启后都要重做**）。
 - **注意**：attach 前必须先释放设备占用，最快的办法是重插一次。
 - **确认**：在 Linux 服务器上 `lsusb`（需装包）可看到已连接的 USB 设备。
 
@@ -41,23 +41,23 @@ sudo adb kill-server      # 关掉权限变更前的 adb 进程
 - **方式二：udev 规则** —— 板子每次通过 USB 接上，自动把设备节点权限改成 `0666`。
 
 ```bash
-sudo tee /etc/udev/rules.d/51-android.rules <<"EOF"
-SUBSYSTEM=="usb",        # 只对 USB 子系统生效
-ATTR{idVendor}=="1d6b",  # 匹配 VID 为 1d6b 的设备（通过 usbipd list 得知）
-MODE="0666",             # 设备节点权限 rw-rw-rw-
-GROUP="plugdev"          # 属组设为 plugdev
-EOF
+vim /etc/udev/rules.d/51-android.rules
+SUBSYSTEM=="usb", ATTR{idVendor}=="1d6b", MODE="0666", GROUP="plugdev"
 ```
 
 - **规则说明**
-	- 放在 `/etc/udev/rules.d/`，文件名 `51-android.rules`。
+	- 放在WSL的 `/etc/udev/rules.d/`，文件名 `51-android.rules`。
 	- `51-` 前缀用于排序，数字越小越早执行（Android 官方推荐用 51）。
-	- 该目录需要 root 写入，所以用 `sudo tee`。
+	- 示例效果为“只对 USB 子系统生效”、“匹配 VID 为 1d6b 的设备（通过 usbipd list 得知）”、“设置设备节点权限为 rw-rw-rw-”、“设置属组为 plugdev”。
+	- ==🔴注意==，格式为**每块设备一条单行完整规则**。
 - **生效时机**：重启后生效。
 
 ## ADB 常用命令
 
 - `adb devices`：查看 Linux 服务器下的 ADB 设备。
+	- `-l` 选项：进一步查看详细信息。
+- `-s <devices 设备名>` 选项：选择对应设备。
 - `adb shell`：登录 ADB 设备。注意，==🔴并不会自动继承板端的环境变量==。
-- `adb push 本地文件（目录） 远程路径`：本地 → 设备。
-- `adb pull 远程文件（目录） 本地路径`：设备 → 本地。
+- `adb push <本地文件 or 目录> <远程路径>`：本地 → 设备。
+- `adb pull <远程文件 or 目录> <本地路径>`：本地 ← 设备。
+

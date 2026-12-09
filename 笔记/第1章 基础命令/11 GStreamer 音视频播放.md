@@ -131,6 +131,7 @@ gst-launch-1.0 uri=file:///meadia/video.mp4 video-sink=fbdevsink # 自动搭建�
 ## gst-play-1.0：简易播放器
 
 - **说明**：基于 `playbin` 的简易播放器，并实现了基础按键交互。
+	- ==🔴不要在后台播放==！会卡住终端。
 - **语法**：`gst-play-1.0 [选项] <文件/文件夹>`
 - **选项**
 	- `--videosink=<元素>`：指定视频输出端。

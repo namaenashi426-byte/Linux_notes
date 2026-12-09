@@ -85,7 +85,7 @@
 for file in *.ogg; do ffmpeg -i "$file" -ar 44100 -c:a pcm_s16le "${file%.*}.wav"; done
 ```
 
-### 9-01 附
+### 10-01 附
 
 ```bash
 ffmpeg -i in.ogg out.wav         # 音频转码（解码重编）

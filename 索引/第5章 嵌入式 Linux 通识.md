@@ -1,64 +1,95 @@
 # 第5章 嵌入式 Linux 通识
 
-9 篇主题笔记。
+10 篇主题笔记。
 
-- [[01 前置知识与 CMake 构建]]
-	- 驱动程序：负责完成硬件初始化与配置，向上提供标准访问接口，并处理中断、DMA、并发、错误与电源管理等，…
-	- 应用程序：负责整体业务逻辑，通过驱动提供的接口使用外设，不直接操作硬件。
-	- 文件描述符（fd）：Linux 系统中代表“打开的文件或 I/O 资源”的非负整数索引（int 型）。
-	- CMake：跨平台的构建系统生成器。
-- [[02 文件 IO]]
-	- 库文件（fcntl.h、unistd.h）：`<fcntl.h>`和`<unistd.h>`。
+- [[01 初识 Linux 文件系统]]
+	- 文件系统
+	- 目录树与路径
+	- 常见目录
+	- 文件类型
+	- 文件名、inode 与文件内容
+- [[02 设备树与设备来源]]
+	- 设备树
+	- Linux 设备来源
+- [[03 sysfs 文件系统]]
+	- sysfs 文件系统。
+	- 通过 sysfs 操作 GPIO。
+	- 通过 sysfs 操作 backlight（屏幕背光亮度）
+- [[04 CMake 构建]]
+	- 最小可用框架
+	- 添加头文件查找目录
+	- 查找依赖库
+	- 链接库
+	- C / C++ 混合工程
+	- 交叉编译工具链文件 .cmake
+	- 构建与编译命令
+- [[05 文件 IO]]
+	- 驱动程序。
+	- 应用程序。
+	- 文件描述符（fd）。
+	- 库文件：`<fcntl.h>`和`<unistd.h>`。
 	- open：来自`<fcntl.h>`，打开设备文件并返回fd。
 	- read：来自`<unistd.h>`，从fd读入n_bytes个字节放到buf缓冲区。
 	- write：来自`<unistd.h>`，从buf写入n_bytes个字节到fd，返回实际写入的字节数。
 	- close：来自`<unistd.h>`，释放fd。
 	- lseek：来自`<unistd.h>`，设置已打开文件的读写偏移量（file offset）。
-- [[03 sysfs 文件系统]]
-	- sysfs 文件系统。
-	- 通过 sysfs 操作 GPIO。
-- [[04 终端编程]]
-	- 库文件（termios.h）：`<termios.h>`。
-	- tty设备节点及类型
-	- 已注册终端
-	- termios结构体：来自`<termios.h>`，“终端属性结构体”，内含输入/输出波特率、控制标志（输入、输…
-	- tcgetattr：读取 `fd` 终端当前的属性，写进 `termios_p` 指向的结构体 —— 相当于给 …
-	- cfmakeraw：把 `termios_p` 配置成“原始模式”：关闭行缓冲/规范模式、关闭回显、关闭特殊字符…
-	- 控制字符标志位（c_cflag）配置：`termios` 的 `c_cflag` 字段负责“数据位 / 校验位 / 停止位 / 硬…
+	- ioctl：设备控制与属性查询
+- [[06 终端编程]]
+	- 库文件：`<termios.h>`。
+	- tty设备节点及类型。
+	- 已注册终端：/proc/tty/devices。
+	- termios结构体。
+	- tcgetattr：读取 `fd` 终端当前的属性，写进 `termios` 结构体。
+	- cfmakeraw：把 `termios_p` 配置成“原始模式”。
+	- 控制字符标志位（c_cflag）配置。
 	- cfsetspeed：同时设置输入、输出波特率。
-	- tcsetattr：把 `termios_p` 里配置好的属性应用到 `fd` 终端 —— 相当于“配置落盘”，…
-- [[05 Input 子系统]]
+	- tcsetattr：把 `termios` 里配置好的属性应用到 `fd` 终端 。
+- [[07 Input 子系统]]
 	- 库文件（linux-input.h）：`<linux/input.h>`。
 	- input设备节点：/dev/input/。
 	- 已注册输入设备：/proc/bus/input/devices。
-	- input_event结构体：来自`<linux/input.h>`，input子系统转换而来的对应的“输入事件结构体”。
-- [[06 音频编程]]
-	- 库文件（alsa-asoundlib.h）：`<alsa/asoundlib.h>`
+	- input_event结构体
+	- 绝对轴与轴编码
+	- input_absinfo 结构体
+	- EVIOCGABS：[[05 文件 IO#ioctl：设备控制与属性查询| ioctl]] 查询参数
+- [[08 tslib 与触摸输入（待定）]]
+	- 库文件（tslib.h）
+	- tslib 与模块链
+	- 模块配置与坐标校准
+	- 单点与多点的数据组织
+	- ts_sample 结构体
+	- ts_sample_mt 结构体
+	- 设备初始化与释放
+	- 单点读取接口
+	- 多点读取接口
+	- Qt 与 tslib 的接入关系
+	- 应用示例
+- [[09 Framebuffer 设备与简单绘图]]
+	- Framebuffer：屏幕显存
+	- fb_fix_screeninfo 结构体
+	- fb_var_screeninfo 结构体
+	- FBIOGET_FSCREENINFO / FBIOGET_VSCREENINFO：[[05 文件 IO#ioctl：设备控制与属性查询| ioctl]] 查询参数
+	- mmap：显存映射
+	- 像素地址与行字节
+	- 颜色位域
+	- 最小绘图程序：清屏、描点、直线
+	- 矩形：描边与填充
+	- 圆：中点算法
+	- 三角形：边函数填充
+- [[10 音频编程]]
+	- 库文件：`<alsa/asoundlib.h>`
 	- sound设备节点：/dev/snd/。
 	- 已注册声卡：/proc/asound/。
-	- snd_mixer_open：混音器初始化第 1 步：创建混音器句柄。
-	- snd_mixer_attach：初始化第 2 步：把混音器绑定到具体声卡。
-	- snd_mixer_selem_register：初始化第 3 步：注册混音器元素（selem）。
-	- snd_mixer_load：初始化第 4 步：加载该声卡的混音器配置，加载完成后才有元素可遍历。
-	- snd_mixer_first_elem：取第一个元素，常作为遍历起点。
-	- snd_mixer_last_elem：取最后一个元素。
-	- snd_mixer_elem_next：取下一个元素，配合 `first_elem` 做遍历。
-	- snd_mixer_elem_prev：取上一个元素。
-	- snd_mixer_selem_get_name：取元素名字，用来区分具体是哪个配置项。
-	- snd_mixer_selem_has_playback_volume：判断该元素是否带**播放**方向的音量（条柱）配置。
-	- snd_mixer_selem_has_capture_volume：判断该元素是否带**录音**方向的音量（条柱）配置。
-	- snd_mixer_selem_has_playback_switch：判断该元素是否带**播放**方向的开关（静音）配置。
-	- snd_mixer_selem_has_capture_switch：判断该元素是否带**录音**方向的开关（静音）配置。
-	- snd_mixer_selem_has_playback_channel：判断元素在**播放**方向是否包含指定通道。
-	- snd_mixer_selem_has_capture_channel：判断元素在**录音**方向是否包含指定通道。
-	- snd_mixer_selem_is_playback_mono：判断元素在**播放**方向是否为单声道。
-	- snd_mixer_selem_is_capture_mono：判断元素在**录音**方向是否为单声道。
-	- snd_mixer_selem_get_playback_volume：读取**播放**方向指定声道的音量。
-	- snd_mixer_selem_get_capture_volume：读取**录音**方向指定声道的音量。
-	- snd_mixer_selem_set_playback_volume：设置**播放**方向指定声道的音量。
-	- snd_mixer_selem_set_capture_volume：设置**录音**方向指定声道的音量。
-	- snd_mixer_selem_set_playback_volume_all：一次性设置**播放**方向所有声道的音量（常用于把左右声道拉成同一个值）。
-	- snd_mixer_selem_set_capture_volume_all：一次性设置**录音**方向所有声道的音量。
-	- snd_mixer_selem_get_playback_volume_range：取元素在**播放**方向的音量范围，用于把界面的 0~100 百分比映射到硬件区间。
-	- snd_mixer_selem_get_capture_volume_range：取元素在**录音**方向的音量范围。
-	- snd_mixer_close：释放混音器句柄。
+	- 混音器初始化。
+	- 元素遍历与属性判断。
+	- 音量读写。
+	- 关闭混音器。
+- [[11 网络编程]]
+	- TCP socket：面向连接的字节流。
+	- 地址结构体与字节序。
+	- socket / bind / listen / accept / connect。
+	- send / recv 与消息边界。
+	- 长度前缀协议。
+	- poll 与非阻塞连接。
+	- 断线、心跳与重连。
+	- 常用调试命令和最小客户端示例。
