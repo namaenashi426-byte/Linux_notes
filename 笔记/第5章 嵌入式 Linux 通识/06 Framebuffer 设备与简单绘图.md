@@ -39,7 +39,7 @@
 
 ## FBIOGET_FSCREENINFO / FBIOGET_VSCREENINFO：查询参数
 
-- **说明**：两个 `ioctl` 请求码定义于 `<linux/fb.h>`，分别把固定参数、可变参数写入调用者提供的结构体；`ioctl` 的通用用法见 [[05 文件 IO#ioctl：设备控制与属性查询| ioctl]]。
+- **说明**：两个 `ioctl` 请求码定义于 `<linux/fb.h>`，分别把固定参数、可变参数写入调用者提供的结构体；`ioctl` 的通用用法见 [[02 文件 IO#ioctl：设备控制与属性查询| ioctl]]。
 - **调用形式**：
 	- `ioctl(fd, FBIOGET_FSCREENINFO, &fix)`：`fd` 为已打开的 framebuffer 设备，`&fix` 指向 `struct fb_fix_screeninfo`。
 	- `ioctl(fd, FBIOGET_VSCREENINFO, &var)`：`&var` 指向 `struct fb_var_screeninfo`。

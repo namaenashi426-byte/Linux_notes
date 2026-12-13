@@ -24037,3 +24037,34 @@
   12 进程与信号 › pidof命令 第114行 匹配=[pidof]
   12 进程与信号 › pidof命令 第115行 匹配=[pidof]
   12 进程与信号 › pidof命令 第119行 匹配=[pidof]
+10:10:17 搜索 "pulse" | mode=sub | cs=true | 命中=0
+10:10:18 搜索 "puls" | mode=sub | cs=true | 命中=0
+10:10:18 搜索 "pul" | mode=sub | cs=true | 命中=1
+  03 串口与 ADB 调试 › ADB 常用命令 第62行 匹配=[pul]
+10:10:18 搜索 "pu" | mode=sub | cs=true | 命中=54
+  01 基础命令 › time cmd／program命令 第40行 匹配=[pu]
+  10 FFmpeg 音视频处理 › ffmpeg：音视频处理 第123行 匹配=[pu]
+  09 ALSA 音频控制 › alsamixer：调节音量 第32行 匹配=[pu]
+  09 ALSA 音频控制 › alsamixer：调节音量 第33行 匹配=[pu]
+  01 其他 Linux 指令 › - 第3行 匹配=[pu]
+  07 QProcess 与进程生命周期 › setupChildProcess函数：子进程 exec 前的钩子 第307行 匹配=[pu]
+  02 调试输出与信号槽 › slots槽函数 第8行 匹配=[pu]
+  01 环境与构建 › QPA环境变量 第19行 匹配=[pu]
+10:10:18 搜索 "p" | mode=sub | cs=true | 命中=901
+  01 基础命令 › 通识基础 第3行 匹配=[p]
+  01 基础命令 › 通识基础 第5行 匹配=[p]
+  01 基础命令 › Linux命令基础格式 第15行 匹配=[p]
+  01 基础命令 › Linux命令基础格式 第16行 匹配=[p]
+  01 基础命令 › time cmd／program命令 第36行 匹配=[p]
+  01 基础命令 › time cmd／program命令 第40行 匹配=[p]
+  14 挂载文件系统 › mount 命令 第6行 匹配=[p]
+  14 挂载文件系统 › mount 命令 第10行 匹配=[p]
+17:48:35 搜索 "来自" | mode=sub | cs=true | 命中=47
+  07 守护进程 › daemon(0,0)：完成守护进程创建中的后台化步骤 第40行 匹配=[来自]
+  06 进程组与会话 › tcsetpgrp函数：设置终端前台进程组 第115行 匹配=[来自]
+  06 定时器与外部程序 › QTimer类 第3行 匹配=[来自]
+  06 定时器与外部程序 › QProcess：：startDetached 第9行 匹配=[来自]
+  05 文本与列表 › QLabel类 第3行 匹配=[来自]
+  05 文本与列表 › QString类 第21行 匹配=[来自]
+  05 文本与列表 › QStringList类 第29行 匹配=[来自]
+  04 布局管理 › QVBoxLayout类 第3行 匹配=[来自]

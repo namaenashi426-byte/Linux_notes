@@ -44,7 +44,7 @@
 
 ## EVIOCGABS：ioctl 参数
 
-- **说明**：指定要查询哪个绝对轴的属性，定义于 `<linux/input.h>`；`ioctl` 的用法见[[05 文件 IO#ioctl：设备控制与属性查询| ioctl]]。
+- **说明**：指定要查询哪个绝对轴的属性，定义于 `<linux/input.h>`；`ioctl` 的用法见[[02 文件 IO#ioctl：设备控制与属性查询| ioctl]]。
 - **使用示例**：
 	- `ioctl(fd, EVIOCGABS(ABS_MT_SLOT), &absinfo)`。
 		- **`fd`**：已打开的输入设备描述符。

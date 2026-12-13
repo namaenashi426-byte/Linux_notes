@@ -38,5 +38,79 @@
 ## alsactl：保存 / 恢复声卡状态
 
 - **说明**：ALSA 的控制命令，用来存取声卡驱动状态。
-- **`alsactl store`**：把当前状态保存到配置文件（默认 `/var/lib/alsa/asound.state`），**关机前**用。
+- **`alsactl store`**：把当前状态保存到配置文件，**关机前**用。
 - **`alsactl restore`**：从配置文件加载状态，**开机时**用。
+> [!note] 注
+> 声音配置文件位于 `/var/lib/alsa/asound.state`。
+
+## PulseAudio：声音服务器
+
+- **说明**：==PulseAudio 是位于应用程序和 ALSA 之间的声音服务器==，负责混音、路由、切换设备和音量，再把音频交给 ALSA 声卡。
+```text
+应用程序 → PulseAudio → ALSA → 声卡
+```
+- **启动模式**
+	- **system 模式**：使用 `--system` 参数启动服务，PulseAudio 将作为系统服务运行，多个用户共用同一个声音服务。
+	- **user 模式**：每个登录用户可以启动属于自己的 PulseAudio 服务（不带 `--system` 参数）。
+- **声音对象**
+	- `source`：音频输入端点，接收麦克风、蓝牙麦克风等设备的音频输入。
+	- `source-output`：服务从某一输入端点读出的音频流。
+	- `sink`：音频输出端点，将音频输出到扬声器、耳机、蓝牙音箱等播放设备。
+	- `sink-input`：服务写入某一输出端点的音频流。
+	- `card`：声卡设备，如 ALSA 声卡或 BlueZ 蓝牙设备。
+	- `profile`：card 工作模式，如模拟立体声、A2DP、HSP/HFP等。
+	- `module`：PulseAudio 的功能模块。
+- **常用模块**
+	- `module-udev-detect`：检测 ALSA 声卡。
+	- `module-alsa-card`：为声卡创建 card、sink 和 source。
+	- `module-bluez5-discover`：通过 BlueZ 发现蓝牙音频设备，并加载 `module-bluez5-device`。
+	- `module-bluez5-device`：创建 `bluez_card`，提供 A2DP、HSP/HFP 等 profile。
+	- `module-bluetooth-policy`：根据蓝牙 profile 自动加载 `module-loopback`。
+	- `module-loopback`：把一路 source 的 PCM 复制到另一路 sink，常用于把输入设备路由到扬声器。
+>[!note] 注
+>`PulseAudio` 服务位于 `/usr/bin/pulseaudio`，服务自启动脚本一般位于 `/etc/init.d/S50pulseaudio`。
+
+## pactl：声音管理器
+
+- **说明**：==PulseAudio 服务的命令行客户端==，用于查看声音对象、切换设备和 profile、调整音量以及加载模块。
+- **语法**：`pactl [选项] <command> [参数]`
+- **可选命令**
+	- `info`：查看 PulseAudio 服务信息。
+	- `list`：列出全部 PulseAudio 声音对象。
+	- `set-default-sink` / `set-default-source`：设置默认输出 / 输入设备。
+	- `set-sink-volume` / `set-sink-mute`：调整输出音量 / 静音。
+	- `set-card-profile`：切换 card 的工作模式。
+	- `load-module` / `unload-module`：加载 / 卸载模块。
+- **全局选项**
+	- `-s <socket>`：指定 PulseAudio socket。
+		- 适用于 pactl 找不到服务实际运行路径的情形；
+		- 也可在服务启动脚本中直接指定环境变量 PULSE_RUNTIME_PATH，一般运行于 `/run/pulse`。
+- **常用命令**
+```bash
+1、查看服务和对象
+pactl info                              # 服务信息、默认 sink/source
+pactl list                              # 列出全部 PulseAudio 声音对象。
+pactl list sinks                        # 列出输出设备-详情
+pactl list short sinks                  # 列出输出设备-概要
+pactl list short sources                # 列出输入设备-概要
+pactl list short cards                  # 列出声卡-概要
+pactl list short modules                # 列出已加载模块-概要
+pactl list short source-outputs         # 列出从 source 读取的音频流-概要
+pactl list short sink-inputs            # 列出写入 sink 的音频流-概要
+
+2、设置默认设备
+pactl set-default-sink <设备名>
+pactl set-default-source <设备名>
+
+3、音量调整
+pactl set-sink-volume <设备名> 30%    # 修改的是当前 port 的音量，可通过输出设备详情查看
+pactl set-sink-port <设备名> <端口名>  # 端口指耳机/扬声器
+pactl set-sink-mute <设备名> toggle   # 静音切换
+
+4、切换 card profile
+pactl set-card-profile <card名> <可用profile>  # 可用 profile 可通过声卡详情查看
+
+5、加载和卸载模块
+pactl load-module <模块名>
+pactl unload-module <模块编号>
+```

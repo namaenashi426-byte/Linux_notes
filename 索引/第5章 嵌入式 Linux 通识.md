@@ -1,21 +1,27 @@
 # 第5章 嵌入式 Linux 通识
 
-10 篇主题笔记。
+12 篇主题笔记。
 
-- [[01 初识 Linux 文件系统]]
+- [[0-前置-01 初识 Linux 文件系统]]
 	- 文件系统
 	- 目录树与路径
 	- 常见目录
 	- 文件类型
 	- 文件名、inode 与文件内容
-- [[02 设备树与设备来源]]
-	- 设备树
-	- Linux 设备来源
-- [[03 sysfs 文件系统]]
+- [[0-前置-02 设备树与设备来源]]
+	- 设备树：节点、属性、Binding、源码定位、修改编译与运行树。
+	- Linux 设备来源：设备模型、总线枚举、代码注册、用户态创建、ACPI及驱动绑定。
+- [[0-前置-03 sysfs 文件系统]]
 	- sysfs 文件系统。
 	- 通过 sysfs 操作 GPIO。
 	- 通过 sysfs 操作 backlight（屏幕背光亮度）
-- [[04 CMake 构建]]
+- [[0-前置-04 D-Bus 总线]]
+	- D-Bus：进程间通信总线。
+	- dbus-send：调用方法。
+	- 内省。
+	- 方法签名。
+	- system bus 权限策略。
+- [[01 CMake 构建]]
 	- 最小可用框架
 	- 添加头文件查找目录
 	- 查找依赖库
@@ -23,7 +29,7 @@
 	- C / C++ 混合工程
 	- 交叉编译工具链文件 .cmake
 	- 构建与编译命令
-- [[05 文件 IO]]
+- [[02 文件 IO]]
 	- 驱动程序。
 	- 应用程序。
 	- 文件描述符（fd）。
@@ -34,7 +40,7 @@
 	- close：来自`<unistd.h>`，释放fd。
 	- lseek：来自`<unistd.h>`，设置已打开文件的读写偏移量（file offset）。
 	- ioctl：设备控制与属性查询
-- [[06 终端编程]]
+- [[03 终端编程]]
 	- 库文件：`<termios.h>`。
 	- tty设备节点及类型。
 	- 已注册终端：/proc/tty/devices。
@@ -44,15 +50,15 @@
 	- 控制字符标志位（c_cflag）配置。
 	- cfsetspeed：同时设置输入、输出波特率。
 	- tcsetattr：把 `termios` 里配置好的属性应用到 `fd` 终端 。
-- [[07 Input 子系统]]
+- [[04 Input 子系统]]
 	- 库文件（linux-input.h）：`<linux/input.h>`。
 	- input设备节点：/dev/input/。
 	- 已注册输入设备：/proc/bus/input/devices。
 	- input_event结构体
 	- 绝对轴与轴编码
 	- input_absinfo 结构体
-	- EVIOCGABS：[[05 文件 IO#ioctl：设备控制与属性查询| ioctl]] 查询参数
-- [[08 tslib 与触摸输入（待定）]]
+	- EVIOCGABS：[[02 文件 IO#ioctl：设备控制与属性查询| ioctl]] 查询参数
+- [[05 tslib 与触摸输入（待定）]]
 	- 库文件（tslib.h）
 	- tslib 与模块链
 	- 模块配置与坐标校准
@@ -64,11 +70,11 @@
 	- 多点读取接口
 	- Qt 与 tslib 的接入关系
 	- 应用示例
-- [[09 Framebuffer 设备与简单绘图]]
+- [[06 Framebuffer 设备与简单绘图]]
 	- Framebuffer：屏幕显存
 	- fb_fix_screeninfo 结构体
 	- fb_var_screeninfo 结构体
-	- FBIOGET_FSCREENINFO / FBIOGET_VSCREENINFO：[[05 文件 IO#ioctl：设备控制与属性查询| ioctl]] 查询参数
+	- FBIOGET_FSCREENINFO / FBIOGET_VSCREENINFO：[[02 文件 IO#ioctl：设备控制与属性查询| ioctl]] 查询参数
 	- mmap：显存映射
 	- 像素地址与行字节
 	- 颜色位域
@@ -76,7 +82,7 @@
 	- 矩形：描边与填充
 	- 圆：中点算法
 	- 三角形：边函数填充
-- [[10 音频编程]]
+- [[07 音频编程]]
 	- 库文件：`<alsa/asoundlib.h>`
 	- sound设备节点：/dev/snd/。
 	- 已注册声卡：/proc/asound/。
@@ -84,7 +90,7 @@
 	- 元素遍历与属性判断。
 	- 音量读写。
 	- 关闭混音器。
-- [[11 网络编程]]
+- [[08 网络编程]]
 	- TCP socket：面向连接的字节流。
 	- 地址结构体与字节序。
 	- socket / bind / listen / accept / connect。

@@ -58,6 +58,8 @@
 	- aplay：播放音频：Linux 的 ALSA（Advanced Linux Sound Architecture…
 	- alsamixer：调节音量：ALSA 的交互式终端图形界面，用来调整播放音量等混音器设置。
 	- alsactl：保存 / 恢复声卡状态：ALSA 的控制命令，用来存取声卡驱动状态。
+	- PulseAudio：声音服务器。
+	- pactl：声音管理器（PulseAudio 服务）。
 - [[10 FFmpeg 音视频处理]]
 	- ffmpeg：音视频处理。
 - [[11 GStreamer 音视频播放]]
