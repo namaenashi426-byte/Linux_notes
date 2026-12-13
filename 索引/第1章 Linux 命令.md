@@ -9,6 +9,7 @@
 	- 绝对路径与相对路径
 	- 特殊路径符：`.` 表示当前目录，`..` 表示上一级目录，`~` 表示 HOME 目录。
 	- time cmd／program命令：查看命令、程序运行耗时。
+	- system函数：程序中执行任意 Shell 命令
 - [[02 目录操作]]
 	- ls命令(list files)：展示文件列表。
 	- cd命令（change directory）：切换工作目录。
@@ -69,8 +70,9 @@
 	- gst-launch-1.0：用 `!` 搭建测试图、playbin、手动解码管线。
 	- gst-play-1.0：简易播放器。
 - [[12 进程与信号]]
-	- kill命令：向进程发送信号（默认 SIGTERM），不是直接删除进程。
-	- 常用信号表：SIGINT、SIGTERM、SIGKILL、SIGSTOP、SIGCONT。
+	- kill命令：向指定进程发送信号。
+	- 常用信号表。
+	- exec命令：用指定脚本替换当前 Shell。
 	- ps命令：查看当前系统进程。
 	- pgrep命令：按进程名或命令行模式查找 PID。
 	- pidof命令：按程序名查找 PID。

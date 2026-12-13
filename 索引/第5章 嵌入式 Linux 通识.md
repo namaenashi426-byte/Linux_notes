@@ -30,16 +30,13 @@
 	- 交叉编译工具链文件 .cmake
 	- 构建与编译命令
 - [[02 文件 IO]]
-	- 驱动程序。
-	- 应用程序。
 	- 文件描述符（fd）。
-	- 库文件：`<fcntl.h>`和`<unistd.h>`。
 	- open：来自`<fcntl.h>`，打开设备文件并返回fd。
 	- read：来自`<unistd.h>`，从fd读入n_bytes个字节放到buf缓冲区。
 	- write：来自`<unistd.h>`，从buf写入n_bytes个字节到fd，返回实际写入的字节数。
 	- close：来自`<unistd.h>`，释放fd。
 	- lseek：来自`<unistd.h>`，设置已打开文件的读写偏移量（file offset）。
-	- ioctl：设备控制与属性查询
+	- ioctl：来自`<sys/ioctl.h>`，设备控制与属性查询
 - [[03 终端编程]]
 	- 库文件：`<termios.h>`。
 	- tty设备节点及类型。
