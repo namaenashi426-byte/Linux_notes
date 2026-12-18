@@ -46,17 +46,61 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "笔记/第5章 嵌入式 Linux 通识/0-前置-02 设备树与设备来源.md",
+                "file": "笔记/第5章 嵌入式 Linux 通识/0-0-2 设备树与设备来源.md",
                 "mode": "source",
                 "source": false
               },
               "pinned": true,
               "icon": "lucide-file",
-              "title": "0-前置-02 设备树与设备来源"
+              "title": "0-0-2 设备树与设备来源"
+            }
+          },
+          {
+            "id": "43ec35a8674d8375",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "项目介绍/基于RK3588的多路智能视频监控系统/1-项目概览.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "1-项目概览"
+            }
+          },
+          {
+            "id": "827ebdf33a0f5515",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "笔记/第5章 嵌入式 Linux 通识/0-1-3 SPI 子系统.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "0-1-3 SPI 子系统"
+            }
+          },
+          {
+            "id": "ee2a760c66a7d4fe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "笔记/第5章 嵌入式 Linux 通识/0-1-2 I2C 子系统.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "0-1-2 I2C 子系统"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -163,7 +207,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "笔记/第5章 嵌入式 Linux 通识/0-前置-02 设备树与设备来源.md",
+                "file": "笔记/第5章 嵌入式 Linux 通识/0-1-3 SPI 子系统.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -234,36 +278,39 @@
       "word-search:增强搜索": false
     }
   },
-  "active": "ee8e4d069b5206dd",
+  "active": "827ebdf33a0f5515",
   "lastOpenFiles": [
-    "笔记/第5章 嵌入式 Linux 通识/02 文件 IO.md",
-    "索引/Linux学习笔记.md",
-    "笔记/第5章 嵌入式 Linux 通识/0-前置-02 设备树与设备来源.md",
-    "笔记/第3章 权限控制/03 权限位相关.md",
-    "笔记/第1章 Linux 命令/01 基础命令.md",
     "索引/第5章 嵌入式 Linux 通识.md",
-    "索引/第3章 权限控制.md",
-    "笔记/第3章 权限控制/01 root 与 sudo.md",
-    "笔记/第3章 权限控制/04 chmod 与 chown.md",
-    "索引/第1章 Linux 命令.md",
-    "笔记/第4章 C-C++通识和各种库函数/04 字符串处理函数.md",
-    "笔记/第4章 C-C++通识和各种库函数/03 字符串的表示.md",
-    "笔记/第1章 Linux 命令/09 ALSA 音频控制.md",
-    "笔记/第1章 Linux 命令/02 目录操作.md",
-    "笔记/第3章 权限控制/02 用户与用户组管理.md",
-    "笔记/第7章 线程与进程/07 守护进程.md",
-    "笔记/第9章 Shell 编程/01 Shell 基础语法.md",
-    "索引/第4章 C-C++通识和各种库函数.md",
-    "笔记/第7章 线程与进程/04 进程基础.md",
-    "笔记/第1章 Linux 命令/12 进程与信号.md",
-    "笔记/第7章 线程与进程/05 进程信号处理.md",
-    "索引/第7章 线程与进程.md",
+    "笔记/第5章 嵌入式 Linux 通识/0-1-3 SPI 子系统.md",
+    "笔记/第5章 嵌入式 Linux 通识/0-1-2 I2C 子系统.md",
+    "项目介绍/基于RK3588的多路智能视频监控系统/1-项目概览.md",
+    "笔记/第5章 嵌入式 Linux 通识/0-0-2 设备树与设备来源.md",
+    "笔记/第5章 嵌入式 Linux 通识/0-1-1 Input 子系统.md",
+    "索引/Linux学习笔记.md",
+    "项目介绍/基于RK3588的多路智能视频监控系统/2-GStreamer.md",
+    "项目介绍/基于RK3588的多路智能视频监控系统/3-V4L2与MPP.md",
+    "项目介绍/基于RK3588的多路智能视频监控系统/4-RTSP.md",
+    "项目介绍/基于RK3588的多路智能视频监控系统",
+    "项目介绍",
+    "Tips/开漏输出.md",
+    "Tips",
+    "笔记/第5章 嵌入式 Linux 通识/07 网络编程.md",
+    "笔记/第5章 嵌入式 Linux 通识/06 音频编程.md",
+    "笔记/第5章 嵌入式 Linux 通识/05 Framebuffer 设备与简单绘图.md",
+    "笔记/第5章 嵌入式 Linux 通识/04 tslib 与触摸输入（待定）.md",
+    "笔记/第5章 嵌入式 Linux 通识/0-0-4 D-Bus 总线.md",
+    "笔记/第5章 嵌入式 Linux 通识/0-0-3 sysfs 文件系统.md",
+    "笔记/第5章 嵌入式 Linux 通识/0-0-1 初识 Linux 文件系统.md",
+    "笔记/第6章 嵌入式 Linux 的交叉编译与板端调试/02 内核编译与库、驱动移植.md",
+    "索引/第6章 嵌入式 Linux 的交叉编译与板端调试.md",
     "笔记/第1章 Linux 命令/08 网络与传输.md",
+    "索引/第1章 Linux 命令.md",
+    "笔记/第5章 嵌入式 Linux 通识/02 文件 IO.md",
+    "笔记/第1章 Linux 命令/01 基础命令.md",
+    "笔记/第1章 Linux 命令/09 ALSA 音频控制.md",
+    "笔记/第3章 权限控制/03 权限位相关.md",
     "a59089d310ff8434746a08524581a085.gif",
-    "笔记/第7章 线程与进程/06 进程组与会话.md",
     "笔记/第1章 Linux 命令/09 ALSA 音频控制.md~RF2abf6e5f.TMP",
-    "笔记/第5章 嵌入式 Linux 通识/0-前置-05 PulseAudio 音频服务.md",
-    "笔记/第5章 嵌入式 Linux 通识/08 网络编程.md",
     "笔记/第5章 嵌入式 Linux 通识/0-前置-04 D-Bus 总线.md~RF2a0bd6f8.TMP",
     "笔记/第5章 嵌入式 Linux 通识/0-前置-04 D-Bus 总线.md~RF2a0bcb11.TMP",
     "9A06F5FA339DC751B8032B8840B77BD7.png",
@@ -278,9 +325,6 @@
     "Pasted image 20261205171445.png",
     "Pasted image 20261205171427.png",
     "Pasted image 20261205170719.png",
-    "索引/第5章 嵌入式 Linux 通识.md~RF29e7b5f.TMP",
-    "笔记/第5章 嵌入式 Linux 通识/09 Framebuffer 基础绘图.md~RF25250d6.TMP",
-    "图片/第6章 嵌入式 Linux 的交叉编译与板端调试",
-    "索引/第1章 基础命令.md~RF4279e31.TMP"
+    "索引/第5章 嵌入式 Linux 通识.md~RF29e7b5f.TMP"
   ]
 }

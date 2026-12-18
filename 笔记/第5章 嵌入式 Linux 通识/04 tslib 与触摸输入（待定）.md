@@ -1,7 +1,7 @@
 ## 库文件（tslib.h）
 
 - **说明**：`<tslib.h>` 提供 tslib 的设备句柄、样本结构体、配置接口和读取接口；链接选项 `-lts` 表示链接 `libts`。
-- **设备接口**：Linux 上通常通过 `/dev/input/eventN` 接收驱动上报的触摸事件；input 事件结构体见 [[04 Input 子系统]]。
+- **设备接口**：Linux 上通常通过 `/dev/input/eventN` 接收驱动上报的触摸事件；input 事件结构体见 [[0-1-1 Input 子系统]]。
 - **基本对象**：
 	- `struct tsdev *`：设备句柄，关联已打开的设备及其处理模块。
 	- `struct ts_sample`：一个单点样本。

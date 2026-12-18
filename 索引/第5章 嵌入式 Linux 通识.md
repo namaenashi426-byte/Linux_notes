@@ -1,26 +1,45 @@
 # 第5章 嵌入式 Linux 通识
 
-12 篇主题笔记。
+14 篇主题笔记。
 
-- [[0-前置-01 初识 Linux 文件系统]]
+- [[0-0-1 初识 Linux 文件系统]]
 	- 文件系统
 	- 目录树与路径
 	- 常见目录
 	- 文件类型
 	- 文件名、inode 与文件内容
-- [[0-前置-02 设备树与设备来源]]
-	- 设备树：节点、属性、Binding、源码定位、修改编译与运行树。
-	- Linux 设备来源：设备模型、总线枚举、代码注册、用户态创建、ACPI及驱动绑定。
-- [[0-前置-03 sysfs 文件系统]]
+- [[0-0-2 设备树与设备来源]]
+	- 设备树：节点与标签、compatible、reg、地址与长度单元。
+- [[0-0-3 sysfs 文件系统]]
 	- sysfs 文件系统。
 	- 通过 sysfs 操作 GPIO。
 	- 通过 sysfs 操作 backlight（屏幕背光亮度）
-- [[0-前置-04 D-Bus 总线]]
+- [[0-0-4 D-Bus 总线]]
 	- D-Bus：进程间通信总线。
 	- dbus-send：调用方法。
 	- 内省。
 	- 方法签名。
 	- system bus 权限策略。
+- [[0-1-1 Input 子系统]]
+	- 库文件：`<linux/input.h>`。
+	- input设备节点：/dev/input/。
+	- 已注册输入设备：/proc/bus/input/devices。
+	- input_event结构体
+	- 绝对轴与轴编码
+	- input_absinfo 结构体
+	- EVIOCGABS：[[02 文件 IO#ioctl：设备控制与属性查询| ioctl]] 查询参数
+- [[0-1-2 I2C 子系统]]
+	- I2C 总线通信协议。
+	- I2C 子系统概述。
+	- I2C 设备树示例。
+- [[0-1-3 SPI 子系统]]
+	- SPI 总线通信协议。
+	- 菊花链连接。
+	- 三线 SPI 总线。
+	- spi-gpio 内核驱动：内核通过 GPIO 模拟 SPI 控制器。
+	- SPI 控制器挂载 74HC595 子设备节点扩展 GPIO。
+	- SPI 子系统概述。
+	- SPI 设备树示例。
 - [[01 CMake 构建]]
 	- 最小可用框架
 	- 添加头文件查找目录
@@ -47,15 +66,7 @@
 	- 控制字符标志位（c_cflag）配置。
 	- cfsetspeed：同时设置输入、输出波特率。
 	- tcsetattr：把 `termios` 里配置好的属性应用到 `fd` 终端 。
-- [[04 Input 子系统]]
-	- 库文件（linux-input.h）：`<linux/input.h>`。
-	- input设备节点：/dev/input/。
-	- 已注册输入设备：/proc/bus/input/devices。
-	- input_event结构体
-	- 绝对轴与轴编码
-	- input_absinfo 结构体
-	- EVIOCGABS：[[02 文件 IO#ioctl：设备控制与属性查询| ioctl]] 查询参数
-- [[05 tslib 与触摸输入（待定）]]
+- [[04 tslib 与触摸输入（待定）]]
 	- 库文件（tslib.h）
 	- tslib 与模块链
 	- 模块配置与坐标校准
@@ -67,7 +78,7 @@
 	- 多点读取接口
 	- Qt 与 tslib 的接入关系
 	- 应用示例
-- [[06 Framebuffer 设备与简单绘图]]
+- [[05 Framebuffer 设备与简单绘图]]
 	- Framebuffer：屏幕显存
 	- fb_fix_screeninfo 结构体
 	- fb_var_screeninfo 结构体
@@ -79,7 +90,7 @@
 	- 矩形：描边与填充
 	- 圆：中点算法
 	- 三角形：边函数填充
-- [[07 音频编程]]
+- [[06 音频编程]]
 	- 库文件：`<alsa/asoundlib.h>`
 	- sound设备节点：/dev/snd/。
 	- 已注册声卡：/proc/asound/。
@@ -87,7 +98,7 @@
 	- 元素遍历与属性判断。
 	- 音量读写。
 	- 关闭混音器。
-- [[08 网络编程]]
+- [[07 网络编程]]
 	- TCP socket：面向连接的字节流。
 	- 地址结构体与字节序。
 	- socket / bind / listen / accept / connect。

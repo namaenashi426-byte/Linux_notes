@@ -24234,3 +24234,25 @@
   01 Shell 基础语法 › 引号与分词机制 第105行 匹配=[s]
   01 Shell 基础语法 › 表达式判断 第180行 匹配=[s]
   01 环境与构建 › 程序自启动 第13行 匹配=[S]
+10:23:41 搜索 "m" | mode=word | cs=false | 命中=8
+  02 内核编译与库、驱动移植 › 库移植与驱动移植 第57行 匹配=[M]
+  06 Framebuffer 设备与简单绘图 › 三角形：边函数填充 第412行 匹配=[m]
+  06 Framebuffer 设备与简单绘图 › 三角形：边函数填充 第413行 匹配=[m]
+  06 Framebuffer 设备与简单绘图 › 三角形：边函数填充 第418行 匹配=[m]
+  06 Framebuffer 设备与简单绘图 › 三角形：边函数填充 第419行 匹配=[m]
+  0-前置-02 设备树与设备来源 › Linux 设备来源 第234行 匹配=[m]
+  09 ALSA 音频控制 › alsamixer：调节音量 第24行 匹配=[M]
+  02 目录操作 › ls命令(list files) 第11行 匹配=[M]
+10:23:41 搜索 "mm" | mode=word | cs=false | 命中=1
+  09 ALSA 音频控制 › alsamixer：调节音量 第27行 匹配=[MM]
+10:23:42 搜索 "mma" | mode=word | cs=false | 命中=0
+10:23:43 搜索 "mmap" | mode=word | cs=false | 命中=9
+  06 Framebuffer 设备与简单绘图 › Framebuffer：屏幕显存 第8行 匹配=[mmap]
+  06 Framebuffer 设备与简单绘图 › mmap：显存映射 第71行 匹配=[mmap]
+  06 Framebuffer 设备与简单绘图 › mmap：显存映射 第73行 匹配=[mmap]
+  06 Framebuffer 设备与简单绘图 › mmap：显存映射 第74行 匹配=[mmap]
+  06 Framebuffer 设备与简单绘图 › mmap：显存映射 第88行 匹配=[mmap]
+  06 Framebuffer 设备与简单绘图 › mmap：显存映射 第90行 匹配=[mmap]
+  06 Framebuffer 设备与简单绘图 › 最小绘图程序：清屏、描点、直线 第243行 匹配=[mmap]
+  06 Framebuffer 设备与简单绘图 › 最小绘图程序：清屏、描点、直线 第245行 匹配=[mmap]
+10:23:46 打开 06 Framebuffer 设备与简单绘图 | detectMode=editor | hasEditor=true | getMode=source

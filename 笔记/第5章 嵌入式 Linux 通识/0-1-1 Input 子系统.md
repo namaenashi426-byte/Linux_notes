@@ -1,4 +1,4 @@
-## 库文件（linux-input.h）
+## 库文件
 
 - **说明**：`<linux/input.h>`。
 
@@ -60,6 +60,4 @@ if (ioctl(fd, EVIOCGABS(ABS_MT_SLOT), &absinfo) == 0) {
 	perror("ioctl");
 }
 ```
-
-- **结果**：例如 `minimum=0、maximum=9`，计算得到 `slots=10`。
 
