@@ -24605,3 +24605,776 @@
   03 终端编程 › tty设备节点 第13行 匹配=[tty]
   12 进程与信号 › ps命令 第60行 匹配=[TTY]
 16:38:46 打开 03 终端编程 | detectMode=editor | hasEditor=true | getMode=source
+11:59:46 搜索 "进程" | mode=word | cs=false | 命中=303
+  02 Shell 作业控制 › 作业与作业号 第3行 匹配=[进程]
+  02 Shell 作业控制 › 作业与作业号 第5行 匹配=[进程]
+  02 Shell 作业控制 › 作业与作业号 第9行 匹配=[进程]
+  02 Shell 作业控制 › &：让程序作业在后台执行 第17行 匹配=[进程]
+  02 Shell 作业控制 › &：让程序作业在后台执行 第18行 匹配=[进程]
+  02 Shell 作业控制 › &：让程序作业在后台执行 第19行 匹配=[进程]
+  02 Shell 作业控制 › &：让程序作业在后台执行 第20行 匹配=[进程]
+  02 Shell 作业控制 › &：让程序作业在后台执行 第24行 匹配=[进程]
+11:59:48 搜索 "进程同步" | mode=word | cs=false | 命中=0
+11:59:51 搜索 "进程同步" | mode=sub | cs=false | 命中=0
+11:59:52 搜索 "进程同步" | mode=word | cs=false | 命中=0
+17:10:04 搜索 "附录" | mode=word | cs=false | 命中=0
+17:10:04 搜索 "附" | mode=word | cs=false | 命中=7
+  01 代码编译与工具链 › 6-01 附 第119行 匹配=[附]
+  02 线程同步 › 7-02 附 第27行 匹配=[附]
+  0-0-1 初识 Linux 文件系统 › 常见目录 第66行 匹配=[附]
+  10 FFmpeg 音视频处理 › ffmpeg：音视频处理 第88行 匹配=[附]
+  08 网络与传输 › iw命令 第101行 匹配=[附]
+  08 网络与传输 › iw命令 第102行 匹配=[附]
+  08 网络与传输 › bluetoothctl：蓝牙设备管理器 第321行 匹配=[附]
+17:11:01 搜索 "附" | mode=word | cs=false | 命中=7
+  01 代码编译与工具链 › 6-01 附 第119行 匹配=[附]
+  02 线程同步 › 7-02 附 第27行 匹配=[附]
+  0-0-1 初识 Linux 文件系统 › 常见目录 第66行 匹配=[附]
+  10 FFmpeg 音视频处理 › ffmpeg：音视频处理 第88行 匹配=[附]
+  08 网络与传输 › iw命令 第101行 匹配=[附]
+  08 网络与传输 › iw命令 第102行 匹配=[附]
+  08 网络与传输 › bluetoothctl：蓝牙设备管理器 第321行 匹配=[附]
+17:11:02 打开 02 线程同步 | detectMode=preview | hasEditor=true | getMode=source
+17:11:02 jumpInPreview: 无内容容器（第 1 次）
+17:11:02 jumpInPreview: root=markdown-preview-sizer markdown-preview-section | nodes=1
+17:11:02 jumpInPreview: 未命中（start=-1），重试第 2 次
+17:11:03 jumpInPreview: root=markdown-preview-sizer markdown-preview-section | nodes=1
+17:11:03 jumpInPreview: 未命中（start=-1），重试第 3 次
+17:11:03 jumpInPreview: root=markdown-preview-sizer markdown-preview-section | nodes=1
+17:11:03 jumpInPreview: 未命中（start=-1），重试第 4 次
+17:11:03 jumpInPreview: root=markdown-preview-sizer markdown-preview-section | nodes=1
+17:11:03 jumpInPreview: sect=7-02 附 | start=-1 | hit=no | anchor=null
+17:11:36 打开 10 FFmpeg 音视频处理 | detectMode=preview | hasEditor=true | getMode=source
+17:11:36 jumpInPreview: 无内容容器（第 1 次）
+17:11:36 jumpInPreview: root=markdown-preview-sizer markdown-preview-section | nodes=1
+17:11:36 jumpInPreview: 未命中（start=-1），重试第 2 次
+17:11:36 jumpInPreview: root=markdown-preview-sizer markdown-preview-section | nodes=1
+17:11:36 jumpInPreview: 未命中（start=-1），重试第 3 次
+17:11:36 jumpInPreview: root=markdown-preview-sizer markdown-preview-section | nodes=1
+17:11:36 jumpInPreview: 未命中（start=-1），重试第 4 次
+17:11:37 jumpInPreview: root=markdown-preview-sizer markdown-preview-section | nodes=1
+17:11:37 jumpInPreview: sect=ffmpeg：音视频处理 | start=-1 | hit=no | anchor=null
+17:11:46 搜索 "附" | mode=word | cs=false | 命中=7
+  01 代码编译与工具链 › 6-01 附 第119行 匹配=[附]
+  02 线程同步 › 7-02 附 第27行 匹配=[附]
+  0-0-1 初识 Linux 文件系统 › 常见目录 第66行 匹配=[附]
+  10 FFmpeg 音视频处理 › ffmpeg：音视频处理 第88行 匹配=[附]
+  08 网络与传输 › iw命令 第101行 匹配=[附]
+  08 网络与传输 › iw命令 第102行 匹配=[附]
+  08 网络与传输 › bluetoothctl：蓝牙设备管理器 第321行 匹配=[附]
+17:11:49 搜索 "附" | mode=word | cs=false | 命中=7
+  01 代码编译与工具链 › 6-01 附 第119行 匹配=[附]
+  02 线程同步 › 7-02 附 第27行 匹配=[附]
+  0-0-1 初识 Linux 文件系统 › 常见目录 第66行 匹配=[附]
+  10 FFmpeg 音视频处理 › ffmpeg：音视频处理 第88行 匹配=[附]
+  08 网络与传输 › iw命令 第101行 匹配=[附]
+  08 网络与传输 › iw命令 第102行 匹配=[附]
+  08 网络与传输 › bluetoothctl：蓝牙设备管理器 第321行 匹配=[附]
+18:43:38 搜索 "PCM" | mode=word | cs=false | 命中=11
+  06 音频编程 › 元素遍历与属性判断 第84行 匹配=[PCM]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第84行 匹配=[PCM]
+  10 FFmpeg 音视频处理 › ffmpeg：音视频处理 第11行 匹配=[PCM]
+  10 FFmpeg 音视频处理 › ffmpeg：音视频处理 第93行 匹配=[pcm]
+  09 ALSA 音频控制 › aplay：播放音频 第8行 匹配=[PCM]
+  09 ALSA 音频控制 › aplay：播放音频 第12行 匹配=[PCM]
+  09 ALSA 音频控制 › aplay：播放音频 第13行 匹配=[PCM]
+  09 ALSA 音频控制 › alsamixer：调节音量 第32行 匹配=[PCM]
+18:43:51 搜索 "PC" | mode=word | cs=false | 命中=0
+18:43:51 搜索 "P" | mode=word | cs=false | 命中=13
+  05 Framebuffer 设备与简单绘图 › 最小绘图程序：清屏、描点、直线 第187行 匹配=[p]
+  05 Framebuffer 设备与简单绘图 › 最小绘图程序：清屏、描点、直线 第193行 匹配=[p]
+  05 Framebuffer 设备与简单绘图 › 最小绘图程序：清屏、描点、直线 第195行 匹配=[p]
+  05 Framebuffer 设备与简单绘图 › 最小绘图程序：清屏、描点、直线 第197行 匹配=[p]
+  05 Framebuffer 设备与简单绘图 › 最小绘图程序：清屏、描点、直线 第198行 匹配=[p]
+  05 Framebuffer 设备与简单绘图 › 最小绘图程序：清屏、描点、直线 第199行 匹配=[p]
+  05 Framebuffer 设备与简单绘图 › 三角形：边函数填充 第392行 匹配=[p]
+  05 Framebuffer 设备与简单绘图 › 三角形：边函数填充 第395行 匹配=[p]
+17:20:52 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+17:20:53 打开 05 查找与筛选 | detectMode=editor | hasEditor=true | getMode=source
+17:21:05 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+17:21:08 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+17:21:12 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+17:21:30 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+17:21:44 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+17:21:47 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+17:21:50 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+17:21:52 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+09:04:10 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:04:12 打开 01 数据类型与修饰符 | detectMode=editor | hasEditor=true | getMode=source
+09:35:43 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:35:45 打开 01 数据类型与修饰符 | detectMode=editor | hasEditor=true | getMode=source
+09:35:55 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:35:58 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:36:01 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:36:03 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:36:46 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:36:49 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:36:52 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:36:56 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:36:59 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:37:04 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:37:07 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:37:39 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:37:42 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:37:53 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:37:59 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:38:00 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:55:36 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:55:37 打开 01 数据类型与修饰符 | detectMode=editor | hasEditor=true | getMode=source
+09:56:14 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:56:17 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:56:20 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:56:32 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:56:37 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:56:40 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:58:06 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:59:18 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:59:26 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:59:32 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:59:36 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:59:38 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:59:41 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:59:44 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:59:46 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+10:00:02 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+10:00:05 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+14:29:16 搜索 "voi" | mode=word | cs=false | 命中=0
+14:29:20 搜索 "vo" | mode=word | cs=false | 命中=0
+14:29:21 搜索 "vol" | mode=word | cs=false | 命中=0
+14:29:23 搜索 "vola" | mode=word | cs=false | 命中=0
+14:29:27 搜索 "volatile" | mode=word | cs=false | 命中=9
+  05 进程信号处理 › signal函数：注册信号处理器 第30行 匹配=[volatile]
+  05 进程信号处理 › volatile sig_atomic_t：处理器与主流程的共享标志 第54行 匹配=[volatile]
+  05 进程信号处理 › volatile sig_atomic_t：处理器与主流程的共享标志 第56行 匹配=[volatile]
+  05 进程信号处理 › volatile sig_atomic_t：处理器与主流程的共享标志 第59行 匹配=[volatile]
+  05 进程信号处理 › volatile sig_atomic_t：处理器与主流程的共享标志 第64行 匹配=[volatile]
+  05 进程信号处理 › volatile sig_atomic_t：处理器与主流程的共享标志 第68行 匹配=[volatile]
+  05 进程信号处理 › 信号处理器与主循环 第92行 匹配=[volatile]
+  01 数据类型与修饰符 › volatile修饰 第45行 匹配=[volatile]
+14:29:28 打开 01 数据类型与修饰符 | detectMode=editor | hasEditor=true | getMode=source
+09:30:34 搜索 "e" | mode=word | cs=false | 命中=8
+  05 文本与列表 › QString类 第25行 匹配=[e]
+  06 音频编程 › 元素遍历与属性判断 第68行 匹配=[e]
+  06 音频编程 › 元素遍历与属性判断 第69行 匹配=[e]
+  06 音频编程 › 元素遍历与属性判断 第70行 匹配=[e]
+  05 Framebuffer 设备与简单绘图 › 三角形：边函数填充 第395行 匹配=[E]
+  05 Framebuffer 设备与简单绘图 › 三角形：边函数填充 第398行 匹配=[E]
+  05 Framebuffer 设备与简单绘图 › 三角形：边函数填充 第400行 匹配=[E]
+  05 Framebuffer 设备与简单绘图 › 三角形：边函数填充 第401行 匹配=[E]
+09:30:35 搜索 "ex" | mode=word | cs=false | 命中=1
+  02 内核编译与库、驱动移植 › 内核编译 第36行 匹配=[EX]
+09:30:35 搜索 "ext" | mode=word | cs=false | 命中=0
+09:30:36 搜索 "exte" | mode=word | cs=false | 命中=0
+09:30:36 搜索 "exter" | mode=word | cs=false | 命中=0
+09:30:36 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:30:37 打开 01 数据类型与修饰符 | detectMode=editor | hasEditor=true | getMode=source
+09:31:32 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:31:37 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:31:40 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:31:43 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:31:57 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:31:59 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:32:03 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:32:09 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:35:47 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:36:25 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:36:27 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:36:47 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:37:35 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:37:49 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:37:54 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:37:57 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第58行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+09:38:08 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第59行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第60行 匹配=[extern]
+09:38:10 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第60行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+09:39:56 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第60行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+09:40:28 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:40:33 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:40:35 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:40:38 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:40:43 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:40:45 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:40:48 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:40:53 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:40:55 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:40:58 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:41:01 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:41:05 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:41:09 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:41:16 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:48:45 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:48:48 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:48:53 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:48:57 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:51:03 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:51:05 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:51:18 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:51:28 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:51:31 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:51:34 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:51:37 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:51:46 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:51:57 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+09:52:11 搜索 "extern" | mode=word | cs=false | 命中=4
+  01 数据类型与修饰符 › extern修饰 第55行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第57行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第61行 匹配=[extern]
+  01 数据类型与修饰符 › extern修饰 第62行 匹配=[extern]
+14:28:50 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:28:51 打开 05 查找与筛选 | detectMode=editor | hasEditor=true | getMode=source
+14:31:51 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:31:51 打开 05 查找与筛选 | detectMode=editor | hasEditor=true | getMode=source
+14:32:34 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:32:38 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:32:39 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:32:40 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:32:57 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:33:01 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:33:03 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:33:05 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:33:06 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:33:07 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:33:08 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:33:30 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:33:32 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:33:34 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
+14:33:35 搜索 "grep" | mode=word | cs=false | 命中=13
+  01 Shell 基础语法 › 命令替换 第80行 匹配=[grep]
+  01 其他 Linux 指令 › - 第9行 匹配=[grep]
+  04 串口与 ADB 调试 › ADB 方式调试（OTG 口） 第13行 匹配=[grep]
+  13 查看系统日志 › dmesg：查看与控制内核日志 第49行 匹配=[grep]
+  12 进程与信号 › ps命令 第70行 匹配=[grep]
+  12 进程与信号 › ps命令 第72行 匹配=[grep]
+  12 进程与信号 › pgrep命令 第106行 匹配=[grep]
+  11 GStreamer 音视频播放 › gst-inspect-1.0：查看 GStreamer 元素及详细属性 第33行 匹配=[grep]
