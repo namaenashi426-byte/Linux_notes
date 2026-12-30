@@ -21,6 +21,7 @@
 - [[0-0-3 驱动入门]]
 	- Linux 设备模型。
 	- Platform 平台设备。
+	- 字符设备。
 - [[0-0-4 sysfs 文件系统]]
 	- sysfs 文件系统。
 	- 通过 sysfs 操作 GPIO。
