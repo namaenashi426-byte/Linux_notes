@@ -25474,3 +25474,28 @@
   07 网络编程 › 长度前缀：给字节流加消息边界 第218行 匹配=[ssize_t]
   07 网络编程 › 最小客户端示例 第342行 匹配=[ssize_t]
   01 数据类型与修饰符 › 数据类型 第4行 匹配=[ssize_t]
+17:49:22 搜索 "p" | mode=word | cs=false | 命中=0
+17:49:23 搜索 "pr" | mode=word | cs=false | 命中=0
+17:49:23 搜索 "pro" | mode=word | cs=false | 命中=0
+17:49:24 搜索 "prob" | mode=word | cs=false | 命中=2
+  0-0-3 驱动入门 › Linux 设备模型 第173行 匹配=[prob]
+  0-0-3 驱动入门 › Linux 设备模型 第174行 匹配=[prob]
+17:49:27 打开 0-0-3 驱动入门 | detectMode=preview | hasEditor=true | getMode=source
+17:49:27 jumpInPreview: root=markdown-preview-sizer markdown-preview-section | nodes=1
+17:49:27 jumpInPreview: sect=Linux 设备模型 | start=-1 | hit=yes | anchor=设备对象                   驱
+17:49:27 jumpInPreview: v6.10.5 terms=["prob"] | marks=0 | 明细= | mark 样式=n/a
+17:49:28 jumpInPreview: 补标第 1 次 | marks=0
+17:49:28 jumpInPreview: 补标第 2 次 | marks=0
+17:49:29 jumpInPreview: 补标第 3 次 | marks=0
+17:49:29 jumpInPreview: 复查标记被清除且补标失败
+17:49:30 打开 0-0-3 驱动入门 | detectMode=preview | hasEditor=true | getMode=source
+17:49:30 jumpInPreview: root=markdown-preview-sizer markdown-preview-section | nodes=1
+17:49:30 jumpInPreview: sect=Linux 设备模型 | start=-1 | hit=yes | anchor=设备对象                   驱
+17:49:30 jumpInPreview: v6.10.5 terms=["prob"] | marks=0 | 明细= | mark 样式=n/a
+17:49:30 jumpInPreview: 补标第 1 次 | marks=0
+17:49:31 jumpInPreview: 补标第 2 次 | marks=0
+17:49:32 jumpInPreview: 补标第 3 次 | marks=0
+17:49:32 jumpInPreview: 复查标记被清除且补标失败
+17:50:01 搜索 "prob" | mode=word | cs=false | 命中=2
+  0-0-3 驱动入门 › Linux 设备模型 第173行 匹配=[prob]
+  0-0-3 驱动入门 › Linux 设备模型 第174行 匹配=[prob]
